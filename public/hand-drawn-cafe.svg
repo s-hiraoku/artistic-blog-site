@@ -1,0 +1,114 @@
+<svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sketch { 
+        stroke-linecap: round; 
+        stroke-linejoin: round; 
+        fill: none; 
+        stroke-width: 2;
+      }
+      .filled { fill-opacity: 0.8; }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="500" height="400" fill="#FFF8E1"/>
+  
+  <!-- Cafe building - hand drawn -->
+  <rect x="50" y="150" width="400" height="200" fill="#D7CCC8" stroke="#8D6E63" class="sketch" stroke-width="3"/>
+  
+  <!-- Roof -->
+  <path d="M30 150 Q250 100 470 150" fill="#8D6E63" stroke="#5D4037" class="sketch" stroke-width="3"/>
+  
+  <!-- Door - hand drawn style -->
+  <rect x="220" y="250" width="60" height="100" fill="#6D4C41" stroke="#3E2723" class="sketch" stroke-width="2"/>
+  <circle cx="270" cy="300" r="3" fill="#FFD54F"/>
+  <path d="M225 255 Q240 250 255 255 M225 265 Q240 260 255 265" stroke="#8D6E63" class="sketch"/>
+  
+  <!-- Windows - sketchy -->
+  <rect x="100" y="200" width="80" height="60" fill="#E1F5FE" stroke="#0277BD" class="sketch"/>
+  <line x1="140" y1="200" x2="140" y2="260" stroke="#0277BD" class="sketch"/>
+  <line x1="100" y1="230" x2="180" y2="230" stroke="#0277BD" class="sketch"/>
+  
+  <rect x="320" y="200" width="80" height="60" fill="#E1F5FE" stroke="#0277BD" class="sketch"/>
+  <line x1="360" y1="200" x2="360" y2="260" stroke="#0277BD" class="sketch"/>
+  <line x1="320" y1="230" x2="400" y2="230" stroke="#0277BD" class="sketch"/>
+  
+  <!-- Cafe sign - hand lettered -->
+  <rect x="180" y="170" width="140" height="40" fill="#FFECB3" stroke="#F57F17" class="sketch" stroke-width="2"/>
+  <text x="250" y="195" text-anchor="middle" font-family="Comic Sans MS, cursive" font-size="18" fill="#E65100">
+    Art Cafe ☕
+  </text>
+  
+  <!-- Awning -->
+  <path d="M170 210 Q250 200 330 210 L330 230 Q250 225 170 230 Z" 
+        fill="#FF8A65" stroke="#D84315" class="sketch"/>
+  
+  <!-- Table and chairs outside - sketchy -->
+  <g transform="translate(120, 320)">
+    <!-- Table -->
+    <ellipse cx="0" cy="0" rx="25" ry="15" fill="#8D6E63" stroke="#5D4037" class="sketch"/>
+    <line x1="-20" y1="0" x2="-20" y2="20" stroke="#5D4037" class="sketch" stroke-width="3"/>
+    <line x1="20" y1="0" x2="20" y2="20" stroke="#5D4037" class="sketch" stroke-width="3"/>
+    
+    <!-- Chairs -->
+    <g transform="translate(-40, 10)">
+      <rect x="-8" y="-5" width="16" height="10" fill="#A1887F" stroke="#6D4C41" class="sketch"/>
+      <rect x="-8" y="-15" width="16" height="10" fill="#A1887F" stroke="#6D4C41" class="sketch"/>
+      <line x1="-8" y1="5" x2="-8" y2="15" stroke="#6D4C41" class="sketch" stroke-width="2"/>
+      <line x1="8" y1="5" x2="8" y2="15" stroke="#6D4C41" class="sketch" stroke-width="2"/>
+    </g>
+    
+    <g transform="translate(40, 10)">
+      <rect x="-8" y="-5" width="16" height="10" fill="#A1887F" stroke="#6D4C41" class="sketch"/>
+      <rect x="-8" y="-15" width="16" height="10" fill="#A1887F" stroke="#6D4C41" class="sketch"/>
+      <line x1="-8" y1="5" x2="-8" y2="15" stroke="#6D4C41" class="sketch" stroke-width="2"/>
+      <line x1="8" y1="5" x2="8" y2="15" stroke="#6D4C41" class="sketch" stroke-width="2"/>
+    </g>
+  </g>
+  
+  <!-- Another table -->
+  <g transform="translate(350, 320)">
+    <ellipse cx="0" cy="0" rx="20" ry="12" fill="#8D6E63" stroke="#5D4037" class="sketch"/>
+    <line x1="-15" y1="0" x2="-15" y2="18" stroke="#5D4037" class="sketch" stroke-width="3"/>
+    <line x1="15" y1="0" x2="15" y2="18" stroke="#5D4037" class="sketch" stroke-width="3"/>
+    
+    <!-- Coffee cup on table -->
+    <ellipse cx="0" cy="-5" rx="4" ry="2" fill="#8B4513" stroke="#654321" class="sketch"/>
+    <path d="M4 -5 Q8 -5 8 -2 Q8 1 4 1" stroke="#654321" class="sketch"/>
+  </g>
+  
+  <!-- Decorative plants -->
+  <g transform="translate(80, 300)">
+    <rect x="-5" y="0" width="10" height="15" fill="#8D6E63" stroke="#5D4037" class="sketch"/>
+    <path d="M0 0 Q-10 -10 -5 -20 M0 0 Q10 -10 5 -20 M0 0 Q0 -15 -8 -25 M0 0 Q0 -15 8 -25" 
+          stroke="#4CAF50" class="sketch" stroke-width="2"/>
+  </g>
+  
+  <g transform="translate(420, 300)">
+    <rect x="-4" y="0" width="8" height="12" fill="#8D6E63" stroke="#5D4037" class="sketch"/>
+    <circle cx="0" cy="-8" r="8" fill="#4CAF50" stroke="#2E7D32" class="sketch"/>
+  </g>
+  
+  <!-- Clouds - hand drawn -->
+  <g stroke="#B0BEC5" fill="#ECEFF1" class="sketch" opacity="0.8">
+    <path d="M80 50 Q60 40 70 25 Q90 30 100 25 Q120 30 110 45 Q100 50 80 50"/>
+    <path d="M350 70 Q330 60 340 45 Q360 50 370 45 Q390 50 380 65 Q370 70 350 70"/>
+    <path d="M200 40 Q180 30 190 15 Q210 20 220 15 Q240 20 230 35 Q220 40 200 40"/>
+  </g>
+  
+  <!-- Birds - simple doodles -->
+  <g stroke="#616161" class="sketch" opacity="0.6">
+    <path d="M150 80 Q155 75 160 80 M155 77 Q160 72 165 77"/>
+    <path d="M300 60 Q305 55 310 60 M305 57 Q310 52 315 57"/>
+  </g>
+  
+  <!-- Hand-drawn decorative elements -->
+  <g stroke="#D7CCC8" class="sketch" opacity="0.5">
+    <circle cx="450" cy="50" r="8"/>
+    <path d="M445 50 L455 50 M450 45 L450 55"/>
+    
+    <circle cx="30" cy="80" r="6"/>
+    <path d="M27 80 L33 80 M30 77 L30 83"/>
+  </g>
+</svg>

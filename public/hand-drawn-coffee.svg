@@ -1,0 +1,95 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .hand-drawn { 
+        stroke-linecap: round; 
+        stroke-linejoin: round; 
+        fill: none; 
+      }
+      .coffee-brown { stroke: #8B4513; fill: #D2691E; }
+      .cup-white { stroke: #333; fill: #FDFCFC; }
+      .steam { stroke: #B0C4DE; opacity: 0.7; }
+      .heart { fill: #FDFCFC; stroke: #8B4513; }
+    </style>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="200" cy="200" r="180" fill="#FFF8DC" stroke="#DEB887" stroke-width="3" class="hand-drawn"/>
+  
+  <!-- Coffee cup - hand drawn style -->
+  <path d="M120 180 Q118 175 122 170 L125 165 Q130 160 140 162 L260 162 Q270 160 275 165 L278 170 Q282 175 280 180 L275 280 Q270 290 260 292 L140 292 Q130 290 125 280 Z" 
+        class="cup-white hand-drawn" stroke-width="3"/>
+  
+  <!-- Coffee inside cup -->
+  <ellipse cx="200" cy="175" rx="65" ry="8" class="coffee-brown"/>
+  
+  <!-- Heart latte art - hand drawn -->
+  <path d="M180 180 Q175 170 185 172 Q195 170 200 175 Q205 170 215 172 Q225 170 220 180 Q215 190 200 200 Q185 190 180 180" 
+        class="heart hand-drawn" stroke-width="2"/>
+  
+  <!-- Cup handle - wobbly hand drawn -->
+  <path d="M280 200 Q300 200 305 220 Q300 240 280 240" 
+        class="hand-drawn" stroke="#333" stroke-width="3"/>
+  
+  <!-- Saucer - hand drawn -->
+  <ellipse cx="200" cy="295" rx="85" ry="15" class="cup-white hand-drawn" stroke-width="2"/>
+  
+  <!-- Steam - wavy hand drawn lines -->
+  <path d="M170 155 Q175 140 170 125 Q165 110 170 95 Q175 80 170 65" 
+        class="steam hand-drawn" stroke-width="2">
+    <animate attributeName="d" 
+             values="M170 155 Q175 140 170 125 Q165 110 170 95 Q175 80 170 65;
+                     M170 155 Q165 140 175 125 Q175 110 165 95 Q165 80 175 65;
+                     M170 155 Q175 140 170 125 Q165 110 170 95 Q175 80 170 65" 
+             dur="3s" repeatCount="indefinite"/>
+  </path>
+  
+  <path d="M200 155 Q205 140 200 125 Q195 110 200 95 Q205 80 200 65" 
+        class="steam hand-drawn" stroke-width="2">
+    <animate attributeName="d" 
+             values="M200 155 Q205 140 200 125 Q195 110 200 95 Q205 80 200 65;
+                     M200 155 Q195 140 205 125 Q205 110 195 95 Q195 80 205 65;
+                     M200 155 Q205 140 200 125 Q195 110 200 95 Q205 80 200 65" 
+             dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  
+  <path d="M230 155 Q235 140 230 125 Q225 110 230 95 Q235 80 230 65" 
+        class="steam hand-drawn" stroke-width="2">
+    <animate attributeName="d" 
+             values="M230 155 Q235 140 230 125 Q225 110 230 95 Q235 80 230 65;
+                     M230 155 Q225 140 235 125 Q235 110 225 95 Q225 80 235 65;
+                     M230 155 Q235 140 230 125 Q225 110 230 95 Q235 80 230 65" 
+             dur="3.5s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Coffee beans around - hand drawn style -->
+  <g class="coffee-brown">
+    <ellipse cx="80" cy="120" rx="8" ry="12" transform="rotate(30 80 120)" stroke-width="2"/>
+    <line x1="80" y1="115" x2="80" y2="125" stroke="#654321" stroke-width="1"/>
+    
+    <ellipse cx="320" cy="100" rx="6" ry="10" transform="rotate(-45 320 100)" stroke-width="2"/>
+    <line x1="320" y1="96" x2="320" y2="104" stroke="#654321" stroke-width="1"/>
+    
+    <ellipse cx="90" cy="300" rx="7" ry="11" transform="rotate(60 90 300)" stroke-width="2"/>
+    <line x1="90" y1="296" x2="90" y2="304" stroke="#654321" stroke-width="1"/>
+    
+    <ellipse cx="310" cy="280" rx="8" ry="12" transform="rotate(-30 310 280)" stroke-width="2"/>
+    <line x1="310" y1="276" x2="310" y2="284" stroke="#654321" stroke-width="1"/>
+  </g>
+  
+  <!-- Decorative doodles - hand drawn -->
+  <g stroke="#DEB887" stroke-width="2" class="hand-drawn" opacity="0.6">
+    <!-- Little hearts -->
+    <path d="M60 60 Q55 55 60 52 Q65 55 70 52 Q75 55 70 60 Q65 65 60 60"/>
+    <path d="M340 340 Q335 335 340 332 Q345 335 350 332 Q355 335 350 340 Q345 345 340 340"/>
+    
+    <!-- Stars -->
+    <path d="M350 80 L355 90 L365 90 L357 97 L360 107 L350 100 L340 107 L343 97 L335 90 L345 90 Z"/>
+    <path d="M50 320 L53 325 L58 325 L54 328 L56 333 L50 330 L44 333 L46 328 L42 325 L47 325 Z"/>
+  </g>
+  
+  <!-- Hand-drawn text -->
+  <text x="200" y="360" text-anchor="middle" font-family="Comic Sans MS, cursive" font-size="24" fill="#8B4513" opacity="0.8">
+    Coffee ♡ Art
+  </text>
+</svg>

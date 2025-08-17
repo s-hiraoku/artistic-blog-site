@@ -1,0 +1,43 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .hand-drawn { 
+        stroke-linecap: round; 
+        stroke-linejoin: round; 
+        fill: none; 
+        stroke-width: 2;
+      }
+    </style>
+  </defs>
+  
+  <!-- Coffee cup - hand drawn style -->
+  <path d="M25 40 Q23 38 25 35 L28 32 Q32 30 40 31 L60 31 Q68 30 72 32 L75 35 Q77 38 75 40 L72 70 Q68 75 60 76 L40 76 Q32 75 28 70 Z" 
+        fill="#D2691E" stroke="#8B4513" class="hand-drawn" stroke-width="2"/>
+  
+  <!-- Coffee inside -->
+  <ellipse cx="50" cy="38" rx="20" ry="4" fill="#654321"/>
+  
+  <!-- Heart latte art -->
+  <path d="M45 40 Q42 37 45 35 Q48 37 50 40 Q52 37 55 35 Q58 37 55 40 Q52 45 50 48 Q48 45 45 40" 
+        fill="#FDFCFC" stroke="#8B4513" class="hand-drawn"/>
+  
+  <!-- Handle -->
+  <path d="M75 50 Q85 50 87 60 Q85 70 75 70" stroke="#8B4513" class="hand-drawn" stroke-width="2"/>
+  
+  <!-- Steam lines -->
+  <path d="M40 28 Q38 20 40 12" stroke="#B0C4DE" class="hand-drawn" opacity="0.7">
+    <animate attributeName="d" 
+             values="M40 28 Q38 20 40 12;M40 28 Q42 20 38 12;M40 28 Q38 20 40 12" 
+             dur="2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M50 28 Q48 20 50 12" stroke="#B0C4DE" class="hand-drawn" opacity="0.7">
+    <animate attributeName="d" 
+             values="M50 28 Q48 20 50 12;M50 28 Q52 20 48 12;M50 28 Q48 20 50 12" 
+             dur="1.8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M60 28 Q58 20 60 12" stroke="#B0C4DE" class="hand-drawn" opacity="0.7">
+    <animate attributeName="d" 
+             values="M60 28 Q58 20 60 12;M60 28 Q62 20 58 12;M60 28 Q58 20 60 12" 
+             dur="2.2s" repeatCount="indefinite"/>
+  </path>
+</svg>

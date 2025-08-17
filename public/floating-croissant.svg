@@ -1,0 +1,68 @@
+<svg viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .pastry-style { 
+        stroke-linecap: round; 
+        stroke-linejoin: round; 
+        stroke-width: 2;
+      }
+    </style>
+  </defs>
+  
+  <!-- Croissant body - hand drawn curved shape -->
+  <path d="M20 40 Q15 35 25 30 Q35 25 50 30 Q70 35 90 45 Q105 50 110 60 Q105 65 95 62 Q80 58 65 55 Q50 52 35 50 Q25 48 20 40" 
+        fill="#DEB887" stroke="#8D6E63" class="pastry-style"/>
+  
+  <!-- Croissant layers - characteristic lines -->
+  <g stroke="#A0522D" class="pastry-style" opacity="0.7">
+    <path d="M25 38 Q40 33 60 38 Q80 43 100 55"/>
+    <path d="M30 45 Q45 40 65 45 Q85 50 105 62"/>
+    <path d="M35 52 Q50 47 70 52 Q90 57 100 65"/>
+  </g>
+  
+  <!-- Croissant tip curves -->
+  <path d="M110 60 Q115 65 112 68 Q108 66 110 60" 
+        fill="#CD853F" stroke="#8D6E63" class="pastry-style"/>
+  
+  <!-- Texture dots -->
+  <g fill="#CD853F" opacity="0.6">
+    <circle cx="40" cy="42" r="1"/>
+    <circle cx="55" cy="45" r="0.8"/>
+    <circle cx="70" cy="48" r="1.2"/>
+    <circle cx="85" cy="52" r="0.9"/>
+  </g>
+  
+  <!-- Sparkly crumbs -->
+  <g fill="#F4A460" opacity="0.8">
+    <circle cx="30" cy="25" r="1">
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="75" cy="30" r="0.8">
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="95" cy="40" r="1.2">
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2.3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Cute face -->
+  <g fill="#8D6E63">
+    <circle cx="45" cy="40" r="1.5"/>
+    <circle cx="58" cy="42" r="1.5"/>
+    <path d="M48 48 Q52 52 56 48" stroke="#8D6E63" fill="none" class="pastry-style"/>
+  </g>
+  
+  <!-- Heat waves -->
+  <g stroke="#FFE0B2" class="pastry-style" opacity="0.5">
+    <path d="M40 25 Q38 18 40 10">
+      <animate attributeName="d" 
+               values="M40 25 Q38 18 40 10;M40 25 Q42 18 38 10;M40 25 Q38 18 40 10" 
+               dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M60 27 Q58 20 60 12">
+      <animate attributeName="d" 
+               values="M60 27 Q58 20 60 12;M60 27 Q62 20 58 12;M60 27 Q58 20 60 12" 
+               dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .brush-style { 
+        stroke-linecap: round; 
+        stroke-linejoin: round; 
+        stroke-width: 1.5;
+      }
+    </style>
+  </defs>
+  
+  <!-- Paintbrush handle -->
+  <rect x="25" y="10" width="10" height="35" rx="2" fill="#8D6E63" stroke="#5D4037" class="brush-style"/>
+  
+  <!-- Metal ferrule -->
+  <rect x="24" y="40" width="12" height="8" rx="1" fill="#C0C0C0" stroke="#888" class="brush-style"/>
+  
+  <!-- Brush bristles -->
+  <g stroke="#2C3E50" class="brush-style">
+    <path d="M26 48 Q25 52 26 55" stroke-width="1"/>
+    <path d="M28 48 Q27 53 28 56" stroke-width="1"/>
+    <path d="M30 48 Q29 54 30 57" stroke-width="1"/>
+    <path d="M32 48 Q31 54 32 57" stroke-width="1"/>
+    <path d="M34 48 Q33 53 34 56" stroke-width="1"/>
+    <path d="M36 48 Q35 52 36 55" stroke-width="1"/>
+  </g>
+  
+  <!-- Paint on brush -->
+  <ellipse cx="30" cy="50" rx="4" ry="2" fill="#FF6B6B" opacity="0.8"/>
+  
+  <!-- Color strokes around -->
+  <g opacity="0.7">
+    <path d="M10 20 Q15 15 20 20" stroke="#4ECDC4" stroke-width="3" class="brush-style"/>
+    <path d="M40 15 Q45 10 50 15" stroke="#96CEB4" stroke-width="3" class="brush-style"/>
+    <path d="M45 35 Q50 30 55 35" stroke="#FFEAA7" stroke-width="3" class="brush-style"/>
+    <path d="M5 40 Q10 35 15 40" stroke="#DDA0DD" stroke-width="3" class="brush-style"/>
+  </g>
+  
+  <!-- Handle texture -->
+  <g stroke="#6D4C41" opacity="0.5" class="brush-style">
+    <line x1="27" y1="15" x2="33" y2="15"/>
+    <line x1="27" y1="20" x2="33" y2="20"/>
+    <line x1="27" y1="25" x2="33" y2="25"/>
+    <line x1="27" y1="30" x2="33" y2="30"/>
+    <line x1="27" y1="35" x2="33" y2="35"/>
+  </g>
+  
+  <!-- Sparkles -->
+  <g fill="#FFD700" opacity="0.8">
+    <circle cx="18" cy="12" r="1"/>
+    <circle cx="42" cy="25" r="1.5"/>
+    <circle cx="15" cy="50" r="1"/>
+  </g>
+</svg>

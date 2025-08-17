@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Japanese Typography and Ma (間) Spacing System */
+@layer base {
+  html {
+    font-family: var(--font-inter), var(--font-noto-sans-jp), sans-serif;
+  }
+  
+  .font-japanese {
+    font-family: var(--font-noto-sans-jp), var(--font-inter), sans-serif;
+  }
+  
+  /* Ma (間) Spacing System - Based on Golden Ratio */
+  .ma-spacing {
+    line-height: 1.618;
+    letter-spacing: 0.02em;
+  }
+  
+  .ma-layout {
+    display: grid;
+    gap: var(--ma-comfortable);
+    padding: var(--ma-comfortable);
+  }
+  
+  /* Motion Preferences */
+  .reduce-motion * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* CSS Variables for shadcn/ui and Japanese Aesthetics */
+@layer base {
+  :root {
+    /* Core Variables */
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.5rem;
+    
+    /* Ma (間) Spacing Variables */
+    --ma-minimal: 0.5rem;
+    --ma-comfortable: 1.618rem;
+    --ma-generous: 2.618rem;
+    --ma-expansive: 4.236rem;
+    
+    /* Seasonal Theme Variables */
+    --season-spring: #FFB6C1;
+    --season-summer: #98FB98;
+    --season-autumn: #DDA0DD;
+    --season-winter: #B0E0E6;
+  }
+  
+  /* Default to Spring theme */
+  .season-spring {
+    --season-primary: var(--season-spring);
+  }
+  
+  .season-summer {
+    --season-primary: var(--season-summer);
+  }
+  
+  .season-autumn {
+    --season-primary: var(--season-autumn);
+  }
+  
+  .season-winter {
+    --season-primary: var(--season-winter);
+  }
+  
+  /* Dark mode */
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+  }
+}
+
+/* Global Styles */
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-japanese;
+  }
+}
+
+/* Japanese Aesthetic Components */
+@layer components {
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .wabi-sabi-surface {
+    background: linear-gradient(135deg, 
+      rgba(255, 255, 255, 0.1) 0%, 
+      rgba(255, 255, 255, 0.05) 100%);
+    backdrop-filter: blur(10px);
+  }
+  
+  .kanso-minimal {
+    @apply p-4 space-y-4;
+  }
+  
+  .ma-breathing {
+    @apply py-8 px-6 md:py-12 md:px-8 lg:py-16 lg:px-12;
+  }
+}
+
+/* Animation Classes */
+@layer utilities {
+  .animate-ma-fade {
+    animation: maFade 1.618s ease-in-out;
+  }
+  
+  .animate-wabi-sabi {
+    animation: wabiSabi 2.618s ease-in-out infinite alternate;
+  }
+  
+  .animate-kanso {
+    animation: kanso 0.8s ease-out;
+  }
+  
+  @keyframes maFade {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes wabiSabi {
+    0% {
+      opacity: 0.8;
+      transform: scale(0.98);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes kanso {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
